@@ -94,6 +94,11 @@ ninja.data = [{id: "nav-about",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-10-24-accessroute-gold-prize/";
+            },},{id: "news-metis-accepted-to-aaai-2027",
+          title: '🎉 METIS Accepted to AAAI 2027',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-01-metis-aaai/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
