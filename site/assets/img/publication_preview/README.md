@@ -23,6 +23,8 @@ Method overview figures rendered directly from the papers (Figure 2, without cap
 - learninglake-main.png: https://arxiv.org/pdf/2609.12754, page 3.
 - sqlstructeval-main.png: https://arxiv.org/pdf/2604.06736v2, page 3; replaces the motivation figure.
 
+- `metis-main.png`: Figure 1 (METIS architecture), page 3 of the author-provided `2064_METIS_A_Routed_Multi_Gran.pdf`, rendered without the caption. The PDF is kept outside the website.
+
 - `human-aligned-main.png`: Figure 3 (pipeline overview), page 3 of https://raw.githubusercontent.com/XanderZhou2022/Human_Aligned_Multi_Agent/main/Human_Aligned_Multi_Agent_Reranking_for_Financial_Document_QA_in_Zero_Shot_Settings.pdf
 - `nighttime-main.png`: Figure 1 (Peru and Philippines scatterplots), page 5 of https://raw.githubusercontent.com/XanderZhou2022/Revisiting-Nighttime-Light-Features-in-Inclusive-Credit-Scoring/main/paper.pdf
 
