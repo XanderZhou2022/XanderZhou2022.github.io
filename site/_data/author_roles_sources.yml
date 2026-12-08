@@ -1,6 +1,7 @@
 # Verification notes; display markers are stored in papers.bib.
 yin-zhou-2026-synthetic-data-ecology: /assets/pdf/synthetic-data-ecology.pdf
-# METIS: Xiangyi He and Yixi Zhou are co-first authors, confirmed by Yixi Zhou on 2026-12-01.
+# METIS: author order and role markers follow the latest public PDF, as requested on 2026-12-09.
+he-etal-2027-metis: https://jefferhe.github.io/METIS/static/papers/METIS.pdf
 zhou2026historical: https://arxiv.org/pdf/2609.12766
 zhou2026learninglake: https://arxiv.org/pdf/2609.12754
 zhou2026sqlstructeval: https://arxiv.org/pdf/2604.06736v2
