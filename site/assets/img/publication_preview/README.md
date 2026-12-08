@@ -33,3 +33,5 @@ Method overview figures rendered directly from the papers (Figure 2, without cap
 - `jev-main.svg`: Figure 1 (workload and evaluation overview), from https://arxiv.org/html/2609.27678v1/contract_inference.svg.
 
 - `findecrowd-main.png`: Figure 2 (FinDeCrowd diagnosis and reranking overview), from https://arxiv.org/html/2609.35782v1/x2.png.
+
+- `synthetic-data-ecology-main.png`: Table I (mining agenda), page 3 of the author-provided paper, hosted at `/assets/pdf/synthetic-data-ecology.pdf`.

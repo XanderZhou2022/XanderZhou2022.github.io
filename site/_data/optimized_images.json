@@ -253,5 +253,11 @@
     "srcset": "/assets/img/optimized/publication_preview-metis-main-360.webp 360w, /assets/img/optimized/publication_preview-metis-main-640.webp 640w",
     "width": 1524,
     "height": 939
+  },
+  "/assets/img/publication_preview/synthetic-data-ecology-main.png": {
+    "src": "/assets/img/optimized/publication_preview-synthetic-data-ecology-main-360.webp",
+    "srcset": "/assets/img/optimized/publication_preview-synthetic-data-ecology-main-360.webp 360w, /assets/img/optimized/publication_preview-synthetic-data-ecology-main-640.webp 640w",
+    "width": 1494,
+    "height": 555
   }
 }
