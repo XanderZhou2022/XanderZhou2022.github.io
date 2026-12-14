@@ -2,19 +2,25 @@
   <section class="experience-section activity-section">
     <h2>{{ group.title }}</h2>
     {% if group.title == 'Academic Service' %}
-      <ul class="academic-service-list">
-        {% for item in group.items %}
-          <li>
-            {% if item.url %}
-              <a class="activity-venue" href="{{ item.url | escape }}">{{ item.title }}</a>,
-            {% else %}
-              <span class="activity-venue">{{ item.title }}</span>,
-            {% endif %}
-            <span class="activity-role">{{ item.description }}</span>,
-            <span class="activity-year">{{ item.date }}</span>
-          </li>
-        {% endfor %}
-      </ul>
+      {% assign service_years = group.items | group_by_exp: 'item', 'item.year | default: item.date' | sort: 'name' | reverse %}
+      {% for year in service_years %}
+        <h3 class="academic-service-year">{{ year.name }}</h3>
+        <ul class="academic-service-list">
+          {% for item in year.items %}
+            <li>
+              {% if item.url %}
+                <a class="activity-venue" href="{{ item.url | escape }}">{{ item.title }}</a>,
+              {% else %}
+                <span class="activity-venue">{{ item.title }}</span>,
+              {% endif %}
+              <span class="activity-role">{{ item.description }}</span>
+              {% if item.date != year.name %}
+                <span class="activity-year">{{ item.date }}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% endfor %}
     {% else %}
       {% for item in group.items %}
         <article class="experience-row experience-row-plain">
