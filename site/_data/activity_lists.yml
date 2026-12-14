@@ -68,6 +68,8 @@
               "date": "2027",
               "icon": "fa-solid fa-pen-to-square",
             },
+            { "title": "Bench2Evidence Bridge @ AAAI", "description": "Reviewer", "date": "2027", "icon": "fa-solid fa-pen-to-square" },
+            { "title": "AI4Research Workshop @ AAAI", "description": "Reviewer", "date": "2027", "icon": "fa-solid fa-pen-to-square" },
             {
               "title": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
               "description": "Reviewer",
