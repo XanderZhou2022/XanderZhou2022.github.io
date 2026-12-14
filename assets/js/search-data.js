@@ -99,6 +99,11 @@ ninja.data = [{id: "nav-about",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-12-01-metis-aaai/";
+            },},{id: "news-provenance-amnesia-accepted-to-aaai-2027-bench2evidence",
+          title: '🎉 Provenance Amnesia Accepted to AAAI 2027 Bench2Evidence',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-15-provenance-amnesia-bench2evidence/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
