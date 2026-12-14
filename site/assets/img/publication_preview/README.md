@@ -35,3 +35,5 @@ Method overview figures rendered directly from the papers (Figure 2, without cap
 - `findecrowd-main.png`: Figure 2 (FinDeCrowd diagnosis and reranking overview), from https://arxiv.org/html/2609.35782v1/x2.png.
 
 - `synthetic-data-ecology-main.png`: Table I (mining agenda), page 3 of the author-provided paper, hosted at `/assets/pdf/synthetic-data-ecology.pdf`.
+
+- `provenance-amnesia-main.png`: Figure 1 (PDAudit overview), page 2 of the author-provided paper, hosted at `/assets/pdf/provenance-amnesia.pdf`, rendered without the caption.
