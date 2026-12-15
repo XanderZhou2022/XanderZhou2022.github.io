@@ -265,5 +265,11 @@
     "srcset": "/assets/img/optimized/publication_preview-provenance-amnesia-main-360.webp 360w, /assets/img/optimized/publication_preview-provenance-amnesia-main-640.webp 462w",
     "width": 1524,
     "height": 855
+  },
+  "/assets/img/publication_preview/grounded-but-incomplete-main.png": {
+    "src": "/assets/img/optimized/publication_preview-grounded-but-incomplete-main-360.webp",
+    "srcset": "/assets/img/optimized/publication_preview-grounded-but-incomplete-main-360.webp 360w, /assets/img/optimized/publication_preview-grounded-but-incomplete-main-640.webp 460w",
+    "width": 1524,
+    "height": 843
   }
 }

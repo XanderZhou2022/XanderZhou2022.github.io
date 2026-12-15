@@ -37,3 +37,5 @@ Method overview figures rendered directly from the papers (Figure 2, without cap
 - `synthetic-data-ecology-main.png`: Table I (mining agenda), page 3 of the author-provided paper, hosted at `/assets/pdf/synthetic-data-ecology.pdf`.
 
 - `provenance-amnesia-main.png`: Figure 1 (PDAudit overview), page 2 of the author-provided paper, hosted at `/assets/pdf/provenance-amnesia.pdf`, rendered without the caption.
+
+- `grounded-but-incomplete-main.png`: Figure 1 (D-MER audit target and OGSAR pipeline), page 2 of the author-provided paper, hosted at `/assets/pdf/grounded-but-incomplete.pdf`, rendered without the caption.
