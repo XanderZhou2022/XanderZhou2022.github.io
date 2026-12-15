@@ -104,6 +104,11 @@ ninja.data = [{id: "nav-about",
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-12-15-provenance-amnesia-bench2evidence/";
+            },},{id: "news-three-papers-accepted-to-frontierir-at-aaai-2027",
+          title: '🎉 Three Papers Accepted to FrontierIR at AAAI 2027',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-15-frontierir-aaai/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
